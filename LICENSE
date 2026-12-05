@@ -1,0 +1,33 @@
+NidoCut — Proprietary Software License
+
+Copyright (c) 2026 NIDO HOLDINGS NEXT GENERATION COMPANY LIMITED.
+All Rights Reserved.
+
+CONFIDENTIAL AND PROPRIETARY
+
+This software, its source code, compiled binaries, native plugins, agent
+workflows, visual design tokens, and accompanying documentation (collectively,
+the "Software") are the confidential and proprietary property of NIDO HOLDINGS
+NEXT GENERATION COMPANY LIMITED ("Nido Holdings").
+
+1. No Open-Source License Granted
+   No part of this Software may be copied, reproduced, republished, modified,
+   distributed, sublicensed, sold, or used to create derivative works without
+   prior written authorization from Nido Holdings.
+
+2. Restrictions on Reverse Engineering
+   Except to the limited extent expressly permitted by applicable mandatory law,
+   you may not decompile, disassemble, decrypt, reverse engineer, tamper with
+   code signatures or runtime integrity protections, or attempt to derive the
+   source code or underlying algorithms of the Software or its bundled plugins.
+
+3. Third-Party Open-Source Components
+   Certain open-source libraries bundled with NidoCut remain subject to their
+   respective licenses (MIT, Apache-2.0, BSD), which are reproduced in full in
+   the application's Acknowledgements view and bundled THIRD-PARTY-NOTICES.txt
+   files.
+
+4. Disclaimer
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.

@@ -1,61 +1,56 @@
-# NidoCut — AI-Native Video & Audio Studio for macOS
+<p align="center">
+  <img src="assets/og-banner.png" alt="NidoCut — Video & Audio Studio for Mac" width="100%" />
+</p>
 
-> **Signed (Developer ID `9QCZ4F58K8`) & Apple Notarized** · **macOS 14.0 Sonoma+ (Apple Silicon)** · **Free Core Forever + Zero-Key Nido Suite Pro**
+<p align="center">
+  <strong>English</strong> · <a href="docs/README.vi.md">Tiếng Việt</a> · <a href="https://tools.nido-holdings.com">Website</a>
+</p>
 
-NidoCut is an Apple Silicon native video & audio editor engineered for local-first speed: cut on timeline, isolate speech on Apple Neural Engine, transcribe frame-accurate captions with Whisper, synthesize Vietnamese voiceovers with VieNeu-TTS, record synchronized cursor + webcam screen demos, and collaborate with AI editors cleanly offline or via NidoHub.
+# NidoCut — Video, Voice & Screen Studio Built for Mac
 
----
+[![Release](https://img.shields.io/github/v/release/stevedat/nidocut-releases?style=flat-square&label=Release&color=0ea5e9)](https://github.com/stevedat/nidocut-releases/releases/latest)
+[![macOS 14+](https://img.shields.io/badge/macOS_14%2B-Apple_Silicon-38bdf8?style=flat-square&logo=apple)](https://github.com/stevedat/nidocut-releases/releases/latest)
+[![Apple Notarized](https://img.shields.io/badge/Apple-Notarized-10b981?style=flat-square&logo=apple)](https://github.com/stevedat/nidocut-releases/releases/latest)
 
-## Download Installers (v0.1.0)
+**NidoCut** brings a fast, private video studio to your Mac — edit titles directly on screen, tuck 3D text behind the speaker, clean up studio voice, add Vietnamese voiceover & karaoke captions, and record smooth app demos with automatic cursor zoom.
 
-This public repository hosts **verified binary installers and release manifests only** (no application source code).
+## Download (v0.1.0)
 
-| Package | Architecture | Format | Size | Direct Download |
-| :--- | :--- | :--- | :---: | :--- |
-| **NidoCut Installer** | Apple Silicon (`arm64`) | `.dmg` | 16.0 MB | [Download `NidoCut-mac-arm64.dmg`](https://github.com/stevedat/nidocut-releases/releases/latest/download/NidoCut-mac-arm64.dmg) |
-| **NidoCut Versioned DMG** | Apple Silicon (`arm64`) | `.dmg` | 16.0 MB | [Download `NidoCut-0.1.0.dmg`](https://github.com/stevedat/nidocut-releases/releases/download/v0.1.0/NidoCut-0.1.0.dmg) |
-| **NidoCut Archive** | Apple Silicon (`arm64`) | `.zip` | 15.1 MB | [Download `NidoCut-macOS-arm64.zip`](https://github.com/stevedat/nidocut-releases/releases/latest/download/NidoCut-macOS-arm64.zip) |
-
-### Install via Homebrew
-
-```bash
-brew tap stevedat/tap
-brew install --cask nidocut
-```
-
-Upgrade anytime with:
+| Platform | Installer | Highlights |
+| :--- | :--- | :--- |
+| **macOS 14+ (Apple Silicon M1–M4)** | [**NidoCut-mac-arm64.dmg**](https://github.com/stevedat/nidocut-releases/releases/latest/download/NidoCut-mac-arm64.dmg) (16.0 MB) | Free Forever Core Editor · Apple Verified & Offline Private |
 
 ```bash
-brew upgrade --cask nidocut
+brew install --cask stevedat/tap/nidocut
 ```
 
----
+## Key Highlights
 
-## Edition Tiers (No Account Required for Core)
+- **Direct-on-Video Editing:** Drag titles and stickers right inside the player with magnetic alignment guides and corner resize handles.
+- **3D Titles Behind Speaker:** Place bold headlines or stickers behind the main presenter automatically — ready for vertical Reels and Shorts.
+- **Crystal-Clear Voice & Captions:** Remove room noise in one click, generate frame-accurate karaoke captions, and create natural Vietnamese voiceovers.
+- **Screen Studio Recorder:** Capture your screen with smooth cursor auto-zoom, click focus, rounded backdrops, and a presenter webcam bubble.
+- **Smart AI Cut Assistant:** Trim pauses and false starts, pick your strongest takes, and balance dialogue levels before export.
+- **Free Core & Free Pro Unlock:** All everyday editing and 1080p export are free forever. Installing **NidoBox**, **NidoOffice**, and **SenBoard** together automatically unlocks **4K / Cinema export, Screen Studio Pro, Scene Voiceover, and AI Editor** at zero cost.
 
-- **Free Forever Core:** Full multi-track timeline editing, 1080p / social presets, color grading & LUTs, transitions, keyframes, Neural Engine Voice Isolation, Single Voiceover TTS, Whisper Auto Captions, Silence/Beat/Vision analysis.
-- **Nido Suite Pro Unlock (`3/3` Ecosystem):** 4K & ProRes 422 HQ export, Screen Studio Pro (cursor telemetry, auto-zoom, style packs), Batch Scene Script Voiceover, and AI Editor unlock automatically when **NidoBox**, **NidoOffice**, and **SenBoard** (Team ID `9QCZ4F58K8`) are installed on your Mac — no license key or cloud login needed.
+## Interface Preview
 
----
+<p align="center">
+  <img src="assets/editor-timeline.jpg" alt="NidoCut Direct-on-Video Canvas & Timeline" width="100%" />
+</p>
 
-## Verify Checksums (`SHA256SUMS.txt`)
+| AI Voiceover & Karaoke Captions | Screen Recording & Auto-Zoom Studio |
+| :---: | :---: |
+| <img src="assets/ai-voice-captions.jpg" width="100%" alt="NidoCut AI Voiceover and Synced Captions" /> | <img src="assets/screen-studio.png" width="100%" alt="NidoCut Screen Recording Studio" /> |
 
-```text
-b3ebc1f500001f23f7063e13f336e8991e894dec0db1cb0499713724af24506b  NidoCut-0.1.0.dmg
-0b0f70fd0fb7d9968ef7961fb78c5f660caa04f80beee3710bab12a9020226fe  NidoCut-0.1.0-macOS-arm64.zip
-b3ebc1f500001f23f7063e13f336e8991e894dec0db1cb0499713724af24506b  NidoCut-mac-arm64.dmg
-b3ebc1f500001f23f7063e13f336e8991e894dec0db1cb0499713724af24506b  NidoCut-macOS-arm64.dmg
-0b0f70fd0fb7d9968ef7961fb78c5f660caa04f80beee3710bab12a9020226fe  NidoCut-macOS-arm64.zip
-```
+## Verify Download & Privacy
 
 ```bash
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
----
+- All video processing runs privately on your Mac. Optional anonymous diagnostics can be turned off anytime in **Settings › Updates**.
+- [Privacy Policy](PRIVACY.md) · [Terms of Use](TERMS.md) · [Report an Issue](https://github.com/stevedat/nidocut-releases/issues)
 
-## Documentation & Legal
-- [Privacy Policy](PRIVACY.md) — Local-first processing & opt-out zero-PII diagnostics
-- [Terms of Use](TERMS.md) — Proprietary software terms & edition rules
-- [License Notice](LICENSE) · [Third-Party Notices](THIRD_PARTY_NOTICES.md)
-- Report bugs or feature requests on [Issues](https://github.com/stevedat/nidocut-releases/issues)
+---
+© 2026 Nido Holdings Next Generation Company Limited. All rights reserved.

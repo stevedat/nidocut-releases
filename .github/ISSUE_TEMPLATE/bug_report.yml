@@ -1,0 +1,25 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in NidoCut
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: NidoCut Version
+      placeholder: e.g. 0.1.0 (1)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS & Mac Model
+      placeholder: e.g. macOS 15.3 on MacBook Pro M3 Pro
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true

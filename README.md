@@ -14,11 +14,11 @@
 
 **NidoCut** brings a fast, private video studio to your Mac — edit titles directly on screen, tuck 3D text behind the speaker, clean up studio voice, add Vietnamese voiceover & karaoke captions, and record smooth app demos with automatic cursor zoom.
 
-## Download (v0.1.0)
+## Download (v0.1.1)
 
 | Platform | Installer | Highlights |
 | :--- | :--- | :--- |
-| **macOS 14+ (Apple Silicon M1–M4)** | [**NidoCut-mac-arm64.dmg**](https://github.com/stevedat/nidocut-releases/releases/latest/download/NidoCut-mac-arm64.dmg) (16.0 MB) | Free Forever Core Editor · Apple Verified & Offline Private |
+| **macOS 14+ (Apple Silicon M1–M4)** | [**NidoCut-mac-arm64.dmg**](https://github.com/stevedat/nidocut-releases/releases/latest/download/NidoCut-mac-arm64.dmg) (16.2 MB) | Free Forever Core Editor · Apple Verified & Offline Private |
 
 ```bash
 brew install --cask stevedat/tap/nidocut
@@ -29,7 +29,7 @@ brew install --cask stevedat/tap/nidocut
 - **Direct-on-Video Editing:** Drag titles and stickers right inside the player with magnetic alignment guides and corner resize handles.
 - **3D Titles Behind Speaker:** Place bold headlines or stickers behind the main presenter automatically — ready for vertical Reels and Shorts.
 - **Crystal-Clear Voice & Captions:** Remove room noise in one click, generate frame-accurate karaoke captions, and create natural Vietnamese voiceovers.
-- **Screen Studio Recorder:** Capture your screen with smooth cursor auto-zoom, click focus, rounded backdrops, and a presenter webcam bubble.
+- **Screen Studio & Presenter Camera:** Capture your screen with smooth cursor auto-zoom, rounded backdrops, and a customizable webcam bubble with portrait blur, studio backgrounds, or clean speaker cutout.
 - **Smart AI Cut Assistant:** Trim pauses and false starts, pick your strongest takes, and balance dialogue levels before export.
 - **Free Core & Free Pro Unlock:** All everyday editing and 1080p export are free forever. Installing **NidoBox**, **NidoOffice**, and **SenBoard** together automatically unlocks **4K / Cinema export, Screen Studio Pro, Scene Voiceover, and AI Editor** at zero cost.
 
